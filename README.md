@@ -33,6 +33,8 @@ Estudante de Análise e Desenvolvimento de Sistemas na **FATEC Mococa** e atualm
 - [**bootcamp-analise-dados-python / agente-ia**](https://github.com/Rafael-Boaro/bootcamp-analise-dados-python): Agente de IA em Python integrado ao SDK oficial do Google Gemini (Gemini 1.5 Flash) com rastreabilidade via logging.
 - [**classificacao-digitos-mnist-pytorch**](https://github.com/Rafael-Boaro/classificacao-digitos-mnist-pytorch): Rede neural feedforward construída do zero em PyTorch com manipulação de tensores e avaliação de acurácia.
 - [**landing-pages-ia-experimento**](https://github.com/Rafael-Boaro/landing-pages-ia-experimento): Automação com prompt engineering para gerar websites completos a partir de dados brutos do Google Maps (17 casos reais).
+- [**ml-metricas-avaliacao-mnist**](https://github.com/Rafael-Boaro/ml-metricas-avaliacao-mnist): Métricas de classificação implementadas manualmente (acurácia, sensibilidade, especificidade, precisão e F-Score) e aplicadas por classe a uma CNN no MNIST.
+- [**vendas-ai**](https://github.com/Rafael-Boaro/vendas-ai): Aplicação analítica de vendas com ETL, dashboard Streamlit e agente de IA integrado.
 
 #### Automação & Nuvem
 - [**DIO-step-functions**](https://github.com/Rafael-Boaro/DIO-step-functions): Orquestração serverless com AWS Step Functions e Amazon States Language (ASL), implementando paralelismo, condições e tratamento de falhas.
@@ -40,8 +42,11 @@ Estudante de Análise e Desenvolvimento de Sistemas na **FATEC Mococa** e atualm
 
 #### Engenharia de Dados & Modelagem
 - [**harvard-cs50-sql**](https://github.com/Rafael-Boaro/harvard-cs50-sql): Resolução integral dos 7 problem sets de Harvard e projeto final com modelagem relacional, 3NF, B-Trees e otimização de queries com `EXPLAIN QUERY PLAN`.
-- [**hyperspectral-crop-monitoring-ai**](https://github.com/Rafael-Boaro/hyperspectral-crop-monitoring-ai): Pipeline de tensores e Data Quality para 10.000 km² de imagens de satélite na competição global AI4SDGs (Líder Técnico).
+- [**hyperspectral-crop-monitoring-ai**](https://github.com/Rafael-Boaro/hyperspectral-crop-monitoring-ai): Pipeline em Python (ETL, PCA, LightGBM) para classificação de cubos hiperespectrais com validação espacial sem vazamento (OA 0,824 no Indian Pines), desenvolvido como líder técnico para a competição AI4SDGs.
 - [**finance-ai-dashboard**](https://github.com/Rafael-Boaro/finance-ai-dashboard): Dashboard financeiro analítico moderno construído com Next.js 16 e simulação de fluxos assíncronos de IA.
+- [**cofre-estoque-inteligente**](https://github.com/Rafael-Boaro/cofre-estoque-inteligente): Controle de estoque e previsão de demanda para cofre refrigerado de medicamentos de alto custo.
+- [**portal-prof-richard**](https://github.com/Rafael-Boaro/portal-prof-richard): Portal educativo em produção com PHP 8.2, React/TypeScript, MySQL, analytics em conformidade com a LGPD e SEO.
+- [**PlaySan-Sistemas**](https://github.com/Rafael-Boaro/PlaySan-Sistemas): Site institucional da PlaySan Sistemas, agência de tecnologia e marketing para negócios locais, com calculadora de retorno estimado.
 
 ---
 
